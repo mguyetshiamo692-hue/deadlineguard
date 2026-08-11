@@ -1,0 +1,1 @@
+Deadline-Guard tracks the reversible deadlines everyone quietly loses — product return windows, free-trial-to-paid conversion dates, subscription cancellation cutoffs, and warranty claim windows — and nags you before the point of no return. Built to solve a real, unaddressed annoyance: not rocket science, just decent parsing and a reminder engine nobody's bothered to build well.
