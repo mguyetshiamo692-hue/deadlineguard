@@ -1,0 +1,6 @@
+{
+  "name": "DeadlineGuard",
+  "description": "Never lose money on expired return windows, free trials, cancellations, or warranties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
